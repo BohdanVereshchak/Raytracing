@@ -9,6 +9,7 @@ set ( SOURCE_ONE_WEEKEND
   src/InOneWeekend/main.cc
   src/InOneWeekend/vec3.h
   src/InOneWeekend/color.h
+  src/InOneWeekend/ray.h
 )
 
 add_executable(inOneWeekend      ${SOURCE_ONE_WEEKEND})
