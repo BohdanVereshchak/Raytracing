@@ -7,7 +7,7 @@ class hit_record {
     public:
         point3 p;
         vec3 normal;
-        double tl;
+        double t;
 };
 
 class hittable {
