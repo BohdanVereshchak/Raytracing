@@ -88,7 +88,7 @@ class camera {
         //     return radius * random_in_unit_disk();
         // }
 
-        color ray_color(const ray& r, int depth, const hittable& world){
+        color ray_color(const ray& r, int depth, const hittable& world) const {
             // If we've exceeded the ray bounce limit, no more light is generated
             if (depth <= 0) return color(0,0,0);
 
